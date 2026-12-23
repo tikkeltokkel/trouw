@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//judithxsimon.com//Save the date//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:huwelijk-20270522@judithxsimon.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Huwelijk Judith & Simon
+LOCATION:Kasteel van Zwijnaarde\, Joachim
+  Schayckstraat 6\, 9052 Gent
+DESCRIPTION:Save the date! Meer info op https://judithxsimon.com
+URL:https://judithxsimon.com
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
